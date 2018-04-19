@@ -15,7 +15,7 @@ https://camo.githubusercontent.com/915b7be44ada53c290eb157634330494ebe3e30a/6874
 
 #### 업데이트 내역(2018.04.17)
 - [X] [이더리움 개요](https://github.com/depromeet/blockchain_study/wiki/이더리움-개요)
-- [ ] 이더리움 클라이언트
+- [X] [이더리움 클라이언트](https://github.com/depromeet/blockchain_study/wiki/이더리움-클라이언트)
 - [ ] Ether와 Gas
 - [ ] Geth 설치
 - [ ] 테스트넷 구동

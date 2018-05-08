@@ -17,7 +17,7 @@ https://camo.githubusercontent.com/915b7be44ada53c290eb157634330494ebe3e30a/6874
 - [X] [이더리움 개요](https://github.com/depromeet/blockchain_study/wiki/이더리움-개요)
 - [X] [이더리움 클라이언트](https://github.com/depromeet/blockchain_study/wiki/이더리움-클라이언트)
 - [X] [Ether와 Gas](https://github.com/depromeet/blockchain_study/wiki/Ether와-Gas)
-- [X] Geth 설치
+- [X] [Geth 설치](https://github.com/depromeet/blockchain_study/wiki/Geth-설치)
 - [ ] 테스트넷 구동
 - [ ] 이더리움 계정 생성,채굴,송금,트랜잭션
 - [ ] JSON-RPC

@@ -13,12 +13,12 @@ https://camo.githubusercontent.com/915b7be44ada53c290eb157634330494ebe3e30a/6874
 
 조금 더 자세한 Ethereum 내용은 [Wiki](https://github.com/ethereum/wiki/wiki)를 참조하세요.
 
-#### 업데이트 내역(2018.05.01)
+#### 업데이트 내역(2018.05.08)
 - [X] [이더리움 개요](https://github.com/depromeet/blockchain_study/wiki/이더리움-개요)
 - [X] [이더리움 클라이언트](https://github.com/depromeet/blockchain_study/wiki/이더리움-클라이언트)
 - [X] [Ether와 Gas](https://github.com/depromeet/blockchain_study/wiki/Ether와-Gas)
 - [X] [Geth 설치](https://github.com/depromeet/blockchain_study/wiki/Geth-설치)
-- [ ] 테스트넷 구동
+- [X] [테스트넷 구동](https://github.com/depromeet/blockchain_study/wiki/테스트넷-구동)
 - [ ] 이더리움 계정 생성,채굴,송금,트랜잭션
 - [ ] JSON-RPC
 - [ ] 스마트계약

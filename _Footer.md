@@ -1,1 +1,1 @@
-Copyright 2018 [Codemath](https://github.com/CodeMath)
+Copyright 2018 by [Codemath](https://github.com/CodeMath)
